@@ -734,69 +734,6 @@ boolean
 
 
 
-## devenv\.flakesIntegration
-
-
-
-Tells if devenv is being imported by a flake\.nix file
-
-
-
-*Type:*
-boolean
-
-
-
-*Default:*
-` true ` when devenv is invoked via the flake integration; ` false ` otherwise\.
-
-*Declared by:*
- - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/update-check\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/update-check.nix)
-
-
-
-## devenv\.latestVersion
-
-
-
-The latest version of devenv\.
-
-
-
-*Type:*
-string
-
-
-
-*Default:*
-` "0.6.3" `
-
-*Declared by:*
- - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/update-check\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/update-check.nix)
-
-
-
-## devenv\.warnOnNewVersion
-
-
-
-Whether to warn when a new version of devenv is available\.
-
-
-
-*Type:*
-boolean
-
-
-
-*Default:*
-` true `
-
-*Declared by:*
- - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/update-check\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/update-check.nix)
-
-
-
 ## difftastic\.enable
 
 
@@ -977,7 +914,7 @@ string
 
 
 *Default:*
-` "devenv-4f9dd9e2a206a002d77291835b2ccda5d6a005688f385d42e41b9853d2112c8e" `
+` "devenv-f4dcdaed55023ac799ba8edb9c93a13b3ce484697bd776ccf6dc1f2b675d8637" `
 
 *Declared by:*
  - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/integrations/hostctl\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/integrations/hostctl.nix)
@@ -2372,6 +2309,8 @@ boolean
 
 ## languages\.lua\.package
 
+
+
 The Lua package to use\.
 
 
@@ -2437,8 +2376,6 @@ package
 
 
 ## languages\.nix\.enable
-
-
 
 Whether to enable tools for Nix development\.
 
@@ -3110,7 +3047,7 @@ string *(read only)*
 
 
 *Example:*
-` "/home/imincik/Projects/geonix-env/code/.devenv/state/php-fpm/<name>.sock" `
+` "/home/runner/work/geospatial-nix.env/geospatial-nix.env/.devenv/state/php-fpm/<name>.sock" `
 
 *Declared by:*
  - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/languages/php\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/languages/php.nix)
@@ -3144,7 +3081,7 @@ attribute set of (string or signed integer or boolean)
 
 ```
 {
-  error_log = "/home/imincik/Projects/geonix-env/code/.devenv/state/php-fpm/php-fpm.log";
+  error_log = "/home/runner/work/geospatial-nix.env/geospatial-nix.env/.devenv/state/php-fpm/php-fpm.log";
 }
 ```
 
@@ -5440,6 +5377,8 @@ boolean
 
 ## pre-commit\.hooks\.\<name>\.description
 
+
+
 Description of the hook\. Used for metadata purposes only\.
 
 
@@ -5474,8 +5413,6 @@ string
 
 
 ## pre-commit\.hooks\.\<name>\.excludes
-
-
 
 Exclude files that were matched by these patterns\.
 
@@ -7516,6 +7453,8 @@ list of string
 
 ## pre-commit\.hooks\.black\.types_or
 
+
+
 List of file types to run on, where only a single type needs to match\.
 
 
@@ -7676,8 +7615,6 @@ package
 
 
 ## pre-commit\.hooks\.clippy\.always_run
-
-
 
 if true this hook will run even if there are no matching files\.
 
@@ -9658,6 +9595,8 @@ string
 
 
 ## pre-commit\.hooks\.denofmt\.language
+
+
 
 The language of the hook - tells pre-commit how to install the hook\.
 
@@ -11725,6 +11664,8 @@ boolean
 
 
 ## pre-commit\.hooks\.flake8
+
+
 
 flake8 hook
 
@@ -13887,6 +13828,8 @@ string
 
 ## pre-commit\.hooks\.hpack\.language
 
+
+
 The language of the hook - tells pre-commit how to install the hook\.
 
 
@@ -15994,6 +15937,8 @@ string
 
 
 ## pre-commit\.hooks\.markdownlint\.excludes
+
+
 
 Exclude files that were matched by these patterns\.
 
@@ -18108,6 +18053,8 @@ string
 
 
 ## pre-commit\.hooks\.nixfmt\.name
+
+
 
 The name of the hook\. Shown during hook execution\.
 
@@ -20251,6 +20198,8 @@ boolean
 
 ## pre-commit\.hooks\.phpcs\.files
 
+
+
 The pattern of files to run on\.
 
 
@@ -22159,6 +22108,8 @@ boolean
 
 
 ## pre-commit\.hooks\.psalm\.package
+
+
 
 An optional package that provides the hook\.
 
@@ -24498,6 +24449,8 @@ string
 
 ## pre-commit\.hooks\.ripsecrets\.language
 
+
+
 The language of the hook - tells pre-commit how to install the hook\.
 
 
@@ -26541,6 +26494,8 @@ submodule
 
 
 ## pre-commit\.hooks\.treefmt\.enable
+
+
 
 Whether to enable this pre-commit hook\.
 
@@ -28761,6 +28716,8 @@ boolean
 
 ## pre-commit\.installationScript
 
+
+
 A bash snippet that installs nix-pre-commit-hooks in the current directory
 
 
@@ -29779,7 +29736,7 @@ path
 
 
 *Default:*
-` "/home/imincik/Projects/geonix-env/code/.devenv/state/caddy" `
+` "/home/runner/work/geospatial-nix.env/geospatial-nix.env/.devenv/state/caddy" `
 
 *Declared by:*
  - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/services/caddy\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/services/caddy.nix)
@@ -30369,7 +30326,7 @@ attribute set of section of an INI file (attrs of INI atom (null, bool, int, flo
     database_dir = baseDir;
     single_node = true;
     view_index_dir = baseDir;
-    uri_file = "/home/imincik/Projects/geonix-env/code/.devenv/state/couchdb/couchdb.uri";
+    uri_file = "/home/runner/work/geospatial-nix.env/geospatial-nix.env/.devenv/state/couchdb/couchdb.uri";
   };
   admins = {
     "admin_username" = "pass";
@@ -30445,7 +30402,7 @@ path
 
 
 *Default:*
-` "/home/imincik/Projects/geonix-env/code/.devenv/state/couchdb" `
+` "/home/runner/work/geospatial-nix.env/geospatial-nix.env/.devenv/state/couchdb" `
 
 *Declared by:*
  - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/services/couchdb\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/services/couchdb.nix)
@@ -30493,7 +30450,7 @@ path
 
 
 *Default:*
-` "/home/imincik/Projects/geonix-env/code/.devenv/state/couchdb/couchdb.uri" `
+` "/home/runner/work/geospatial-nix.env/geospatial-nix.env/.devenv/state/couchdb/couchdb.uri" `
 
 *Declared by:*
  - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/services/couchdb\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/services/couchdb.nix)
@@ -30516,7 +30473,7 @@ path
 
 
 *Default:*
-` "/home/imincik/Projects/geonix-env/code/.devenv/state/couchdb" `
+` "/home/runner/work/geospatial-nix.env/geospatial-nix.env/.devenv/state/couchdb" `
 
 *Declared by:*
  - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/services/couchdb\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/services/couchdb.nix)
@@ -31207,6 +31164,8 @@ package
 
 
 ## services\.mailpit\.additionalArgs
+
+
 
 Additional arguments passed to ` mailpit `\.
 
@@ -33700,6 +33659,8 @@ Port for the Web UI\.
 
 ## services\.varnish\.enable
 
+
+
 Whether to enable Varnish process and expose utilities\.
 
 
@@ -34230,6 +34191,5 @@ path
 
 *Declared by:*
  - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/integrations/starship\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/integrations/starship.nix)
-
 
 
