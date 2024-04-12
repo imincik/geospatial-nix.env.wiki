@@ -1,1 +1,3 @@
-Welcome to the geospatial-nix.env wiki!
+# Geospatial NIX.env documentation
+
+* [Configuration options](wiki/Configuration)
