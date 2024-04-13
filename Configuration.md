@@ -32578,6 +32578,301 @@ The port to listen on for transport traffic\.
 
 
 
+## services\.pg_featureserv\.enable
+
+
+
+Whether to enable pg_featureserv service\.
+
+
+
+*Type:*
+boolean
+
+
+
+*Default:*
+` false `
+
+
+
+*Example:*
+` true `
+
+*Declared by:*
+ - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/services/pg_featureserv\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/services/pg_featureserv.nix)
+
+
+
+## services\.pg_featureserv\.package
+
+
+
+Which pg_featureserv package to use\.
+
+
+
+*Type:*
+package
+
+
+
+*Default:*
+` pkgs.pg_featureserv `
+
+*Declared by:*
+ - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/services/pg_featureserv\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/services/pg_featureserv.nix)
+
+
+
+## services\.pg_featureserv\.postgres\.database
+
+
+
+PostgreSQL database name\.
+
+
+
+*Type:*
+string
+
+
+
+*Default:*
+` "postgres" `
+
+*Declared by:*
+ - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/services/pg_featureserv\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/services/pg_featureserv.nix)
+
+
+
+## services\.pg_featureserv\.postgres\.host
+
+
+
+PostgreSQL database host\.
+
+
+
+*Type:*
+null or string
+
+
+
+*Default:*
+` null `
+
+*Declared by:*
+ - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/services/pg_featureserv\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/services/pg_featureserv.nix)
+
+
+
+## services\.pg_featureserv\.postgres\.port
+
+
+
+PostgreSQL database port\.
+
+
+
+*Type:*
+signed integer
+
+
+
+*Default:*
+` 5432 `
+
+*Declared by:*
+ - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/services/pg_featureserv\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/services/pg_featureserv.nix)
+
+
+
+## services\.pg_featureserv\.settings
+
+
+
+pg_featureserv configuration\. Refer to
+[https://github\.com/CrunchyData/pg_featureserv/blob/master/config/pg_featureserv\.toml\.example](https://github\.com/CrunchyData/pg_featureserv/blob/master/config/pg_featureserv\.toml\.example)
+for an example\.
+
+
+
+*Type:*
+attribute set
+
+
+
+*Default:*
+` { } `
+
+
+
+*Example:*
+
+```
+{
+  Server.HttpPort = 9001;
+  Paging.LimitMax = 1000;
+}
+
+```
+
+*Declared by:*
+ - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/services/pg_featureserv\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/services/pg_featureserv.nix)
+
+
+
+## services\.pg_tileserv\.enable
+
+
+
+Whether to enable pg_tileserv service\.
+
+
+
+*Type:*
+boolean
+
+
+
+*Default:*
+` false `
+
+
+
+*Example:*
+` true `
+
+*Declared by:*
+ - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/services/pg_tileserv\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/services/pg_tileserv.nix)
+
+
+
+## services\.pg_tileserv\.package
+
+
+
+Which pg_tileserv package to use\.
+
+
+
+*Type:*
+package
+
+
+
+*Default:*
+` pkgs.pg_tileserv `
+
+*Declared by:*
+ - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/services/pg_tileserv\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/services/pg_tileserv.nix)
+
+
+
+## services\.pg_tileserv\.postgres\.database
+
+
+
+PostgreSQL database name\.
+
+
+
+*Type:*
+string
+
+
+
+*Default:*
+` "postgres" `
+
+*Declared by:*
+ - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/services/pg_tileserv\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/services/pg_tileserv.nix)
+
+
+
+## services\.pg_tileserv\.postgres\.host
+
+
+
+PostgreSQL database host\.
+
+
+
+*Type:*
+null or string
+
+
+
+*Default:*
+` null `
+
+*Declared by:*
+ - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/services/pg_tileserv\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/services/pg_tileserv.nix)
+
+
+
+## services\.pg_tileserv\.postgres\.port
+
+
+
+PostgreSQL database port\.
+
+
+
+*Type:*
+signed integer
+
+
+
+*Default:*
+` 5432 `
+
+*Declared by:*
+ - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/services/pg_tileserv\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/services/pg_tileserv.nix)
+
+
+
+## services\.pg_tileserv\.settings
+
+
+
+pg_tileserv configuration\. Refer to
+[https://github\.com/CrunchyData/pg_tileserv/blob/master/config/pg_tileserv\.toml\.example](https://github\.com/CrunchyData/pg_tileserv/blob/master/config/pg_tileserv\.toml\.example)
+for an example\.
+
+
+
+*Type:*
+attribute set
+
+
+
+*Default:*
+` { } `
+
+
+
+*Example:*
+
+```
+{
+  CoordinateSystem = {
+    SRID = 3857;
+    Xmin = "-20037508.3427892";
+    Ymin = "-20037508.3427892";
+    Xmax = "20037508.3427892";
+    Ymax = "20037508.3427892";
+  };
+}
+
+```
+
+*Declared by:*
+ - [https://github\.com/imincik/geospatial-nix\.env/blob/master/modules/services/pg_tileserv\.nix](https://github.com/imincik/geospatial-nix.env/blob/master/modules/services/pg_tileserv.nix)
+
+
+
 ## services\.postgres\.enable
 
 
